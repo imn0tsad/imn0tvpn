@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.8",
-    "notes":  "Приложения: «Добавить приложение…» показывает запущенные программы — добавление одним кликом, с поиском; «Другая программа…» открывает выбор .exe. В режиме «Все через VPN» список приложений скрыт, заголовок списка зависит от режима: «Идут напрямую» или «Идут через VPN».",
-    "pub_date":  "2026-11-10T23:36:18Z",
+    "version":  "0.2.10",
+    "notes":  "В «Цепочке» отправка и приём могут идти через разные входы. На совместимых нодах пути меняются во время открытого соединения с сохранением внешнего IP.",
+    "pub_date":  "2026-11-29T19:57:22Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa25TdWlCU29MdDM1L3RLdUx6RXdpazdrazBPclRPOVBkVXpVRkhOQXJlY0NHd3NUbjQzTFpYRlI1Q215RS9iNyt2bEVsR09YMkc5cmZrNkRyKyt4UTd3WEUyOFo2Vnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzUzNzUwCWZpbGU6SW1uMHRWUE5fMC4yLjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi44CkQ2bDl1MW5rZkxnc1FCNHpyak5ZR1EyNkxiSy9jZWZiSklvUkdTM1JIMkkvZ21NV1BySmpyY2xGUlREeXVSamxZcTRDZUZrNGJtT20ybTBNM1pKVEN3PT0K",
-                                             "url":  "https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.8/Imn0tVPN_0.2.8_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa25TdWlCU29MdDVRODFibU1seDFyRnhZSS9vTm1RbmhyeCtrMTJFS3RnYVdJbHdqYVA5VUtTVlBrNXVzOFpuQnd5a2M0VHBROXBTeGJrYXJwamsrTU84VFRsTnVXd0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTgxNjk3CWZpbGU6SW1uMHRWUE5fMC4yLjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTAKbjdLSmRNcTNkRzMxMjBqYVRJcldnTFBPNzZ1TEFvYjRwQ0RmdVlhaldSd2hITks2QkNwY0FZNEM4b1BHUVJWK0xrQWIrWlFsaHk0QXo2TVk0M0tTQlE9PQo=",
+                                             "url":  "https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.10/Imn0tVPN_0.2.10_x64-setup.exe"
                                          }
                   }
 }

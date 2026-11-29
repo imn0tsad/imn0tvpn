@@ -8,11 +8,11 @@
 
 Своё ядро на Rust: без Xray и sing-box внутри, один небольшой и быстрый движок для обеих платформ.
 
-[![Windows](https://img.shields.io/badge/Windows-0.2.8-30D158?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.8/Imn0tVPN_0.2.8_x64-setup.exe)
+[![Windows](https://img.shields.io/badge/Windows-0.2.10-30D158?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.10/Imn0tVPN_0.2.10_x64-setup.exe)
 &nbsp;
-[![macOS](https://img.shields.io/badge/macOS-0.2.8-30D158?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.8/Imn0tVPN_0.2.8.dmg)
+[![macOS](https://img.shields.io/badge/macOS-0.2.10-30D158?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.10/Imn0tVPN_0.2.10.dmg)
 &nbsp;
-[![Android](https://img.shields.io/badge/Android-0.2.8-30D158?style=for-the-badge&logo=android&logoColor=white)](https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.8/Imn0tVPN_0.2.8.apk)
+[![Android](https://img.shields.io/badge/Android-0.2.10-30D158?style=for-the-badge&logo=android&logoColor=white)](https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.10/Imn0tVPN_0.2.10.apk)
 
 Windows 10 и 11 · x64 · 6 МБ &nbsp;·&nbsp; macOS 14+ · Apple Silicon · 6 МБ &nbsp;·&nbsp; Android 8+ · arm64 · 18 МБ
 
@@ -41,7 +41,7 @@ Windows 10 и 11 · x64 · 6 МБ &nbsp;·&nbsp; macOS 14+ · Apple Silicon · 6
 
 ## Установка на Windows
 
-1. Скачайте **[Imn0tVPN_0.2.8_x64-setup.exe](https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.8/Imn0tVPN_0.2.8_x64-setup.exe)** и запустите.
+1. Скачайте **[Imn0tVPN_0.2.10_x64-setup.exe](https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.10/Imn0tVPN_0.2.10_x64-setup.exe)** и запустите.
 2. Windows может показать «Система Windows защитила ваш компьютер» — нажмите **Подробнее → Выполнить в любом случае**. Установщик пока не подписан сертификатом.
 3. Подтвердите права администратора: они нужны службе, которая управляет туннелем.
 4. В приложении нажмите **＋** и вставьте ссылку на подписку из личного кабинета или Telegram-бота.
@@ -51,14 +51,14 @@ Windows 10 и 11 · x64 · 6 МБ &nbsp;·&nbsp; macOS 14+ · Apple Silicon · 6
 
 ## Установка на macOS
 
-1. Скачайте **[Imn0tVPN_0.2.8.dmg](https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.8/Imn0tVPN_0.2.8.dmg)**, откройте и перетащите Imn0tVPN в папку «Программы».
+1. Скачайте **[Imn0tVPN_0.2.10.dmg](https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.10/Imn0tVPN_0.2.10.dmg)**, откройте и перетащите Imn0tVPN в папку «Программы».
 2. При первом запуске macOS напишет, что не может проверить разработчика. Откройте **«Системные настройки» → «Конфиденциальность и безопасность»** и нажмите **«Всё равно открыть»**. Приложение пока не подписано сертификатом Apple.
 3. Приложение попросит пароль администратора, чтобы поставить службу, которая управляет туннелем.
 4. Нажмите **＋**, вставьте ссылку на подписку, выберите сервер и нажмите кнопку включения.
 
 ## Установка на Android
 
-1. Скачайте **[Imn0tVPN_0.2.8.apk](https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.8/Imn0tVPN_0.2.8.apk)** на телефон и откройте файл.
+1. Скачайте **[Imn0tVPN_0.2.10.apk](https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.10/Imn0tVPN_0.2.10.apk)** на телефон и откройте файл.
 2. Android спросит разрешение на установку из этого источника (браузера или файлового менеджера) — разрешите. Play Protect может предупредить о неизвестном приложении: его нет в Google Play.
 3. Скопируйте ссылку на подписку из личного кабинета или Telegram-бота и нажмите **＋** — приложение возьмёт её из буфера обмена.
 4. Нажмите кнопку включения и разрешите создание VPN-подключения.
@@ -104,7 +104,7 @@ Windows 10 и 11 · x64 · 6 МБ &nbsp;·&nbsp; macOS 14+ · Apple Silicon · 6
 ## Проверка файла
 
 ```
-SHA-256 (Windows)  323bf66c1a701b679766064ce3adc795bf362cc1828662eafac43cffc6aa4961
+SHA-256 (Windows)  e5bd04ab71a1ab5585afe565eab878420d8dd83fa43963d07d48b5aab6c47a49
 ```
 
 SHA-256 файлов для macOS и Android — в описании релиза.
