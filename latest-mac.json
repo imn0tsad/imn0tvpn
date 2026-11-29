@@ -1,8 +1,8 @@
 {
-  "version": "0.2.10",
-  "notes": "В «Цепочке» отправка и приём могут идти через разные входы. Совместимые ноды меняют пути открытого соединения с сохранением внешнего IP.",
-  "pub_date": "2026-11-29T19:48:01Z",
-  "url": "https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.10/Imn0tVPN_0.2.10.dmg",
-  "sha256": "7b65cdc023187412deb32632b2027bd0804fbbac5e8444b0b4e544fc21a4c291",
-  "signature": "i2RTBN4Aghji/AS/lxLQ3DC6Iomdb9554ChFhgrGy/nbWUIA3TJrRASc+0k5XCFasa+6bsWOjepuH3XFbcA1CA=="
+  "version": "0.2.11",
+  "notes": "«Цепочка» автоматически получает входы у провайдера выбранной подписки. Можно добавить несколько провайдеров, и у каждого будут свои входы. При обновлении сохраняются подписки, настройки и выбранный сервер.",
+  "pub_date": "2026-11-29T21:22:41Z",
+  "url": "https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.11/Imn0tVPN_0.2.11.dmg",
+  "sha256": "0e194fd6eeac40ece09b98f65d5b803a2afcb41b10c1c645ef37e71da9d7f1f6",
+  "signature": "xYzeT9oO6IR/q9XwDhfEbT3XJAeWMcvt0NS9Va0BoiYBlw7A8BJ2K5OA8DTxcUpaPIYSvTCncEpIg6tSZjr8CQ=="
 }

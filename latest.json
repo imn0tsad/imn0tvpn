@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.10",
-    "notes":  "В «Цепочке» отправка и приём могут идти через разные входы. На совместимых нодах пути меняются во время открытого соединения с сохранением внешнего IP.",
-    "pub_date":  "2026-11-29T19:57:22Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa25TdWlCU29MdDVRODFibU1seDFyRnhZSS9vTm1RbmhyeCtrMTJFS3RnYVdJbHdqYVA5VUtTVlBrNXVzOFpuQnd5a2M0VHBROXBTeGJrYXJwamsrTU84VFRsTnVXd0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTgxNjk3CWZpbGU6SW1uMHRWUE5fMC4yLjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTAKbjdLSmRNcTNkRzMxMjBqYVRJcldnTFBPNzZ1TEFvYjRwQ0RmdVlhaldSd2hITks2QkNwY0FZNEM4b1BHUVJWK0xrQWIrWlFsaHk0QXo2TVk0M0tTQlE9PQo=",
-                                             "url":  "https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.10/Imn0tVPN_0.2.10_x64-setup.exe"
-                                         }
-                  }
+  "version": "0.2.11",
+  "notes": "«Цепочка» автоматически получает входы у провайдера выбранной подписки. Можно добавить несколько провайдеров, и у каждого будут свои входы. При обновлении сохраняются подписки, настройки и выбранный сервер.",
+  "pub_date": "2026-11-29T21:22:41Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa25TdWlCU29MdHpsMkR6WTA2TXgrZzRuU2U3WGVvVkZBSUp1K29ZdVBNcUU4Qkt0RjdtaFR5MGljNjc4MGc2dVBNQVE3WTQzcC9MK0tCcy90ODFvQWpGUHN6Z2RSc3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg3MzQ4CWZpbGU6SW1uMHRWUE5fMC4yLjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTEKMHFJWUVUM0hBKzFwaG9EekNUemVJaWxoMVFNYlRSYno2ektiRlNTUitsaGJaTktwaU9CMFVzUXJMbjc5OG1qSzJsUVdPNW9BUTFDbDJtNU1KN0M1RFE9PQo=",
+      "url": "https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.11/Imn0tVPN_0.2.11_x64-setup.exe"
+    }
+  }
 }
