@@ -1,8 +1,8 @@
 {
-  "version": "0.2.9",
-  "notes": "Клиент подхватывает правила для доменов и IP из подписки. Обновите подписку, чтобы применить их. Второй IP ноды снова доступен как вход в цепочку.",
-  "pub_date": "2026-11-28T23:02:16Z",
-  "url": "https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.9/Imn0tVPN_0.2.9.dmg",
-  "sha256": "3140e02b2d14ea28176581045d40ce16ef73d544859aa3d846c085132fe5bd1f",
-  "signature": "c4A4/jhP48wy9UmERR+tRuhASSNPDKjcTY+Zsy+Rta0Eg4ExIdqtiQCHdVyguw3NVZynMi0TTOa0c9ThybDXAA=="
+  "version": "0.2.10",
+  "notes": "В «Цепочке» отправка и приём могут идти через разные входы. Совместимые ноды меняют пути открытого соединения с сохранением внешнего IP.",
+  "pub_date": "2026-11-29T19:48:01Z",
+  "url": "https://github.com/imn0tsad/imn0tvpn/releases/download/v0.2.10/Imn0tVPN_0.2.10.dmg",
+  "sha256": "7b65cdc023187412deb32632b2027bd0804fbbac5e8444b0b4e544fc21a4c291",
+  "signature": "i2RTBN4Aghji/AS/lxLQ3DC6Iomdb9554ChFhgrGy/nbWUIA3TJrRASc+0k5XCFasa+6bsWOjepuH3XFbcA1CA=="
 }
